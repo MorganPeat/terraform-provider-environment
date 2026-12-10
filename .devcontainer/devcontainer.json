@@ -3,7 +3,7 @@
 {
 	"name": "Go",
 	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
-	"image": "mcr.microsoft.com/devcontainers/go:1.26",
+	"image": "mcr.microsoft.com/devcontainers/go:1.27",
 	"containerEnv": {
 		"COPILOT_GITHUB_TOKEN": "${localEnv:COPILOT_API_KEY}",
 		"BOBSHELL_API_KEY": "${localEnv:BOBSHELL_API_KEY}",
@@ -12,7 +12,7 @@
 	"features": {
 		"ghcr.io/devcontainers/features/copilot-cli:1.0": {},
 		"ghcr.io/devcontainers/features/node:1.7": {
-			"version": "24.14"
+			"version": "24.24"
 		}
 	}
 }
