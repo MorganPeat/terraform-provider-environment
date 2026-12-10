@@ -48,7 +48,7 @@ The data sources work with Terraform `>= 1.0`. Provider-defined functions such a
 
 * [Terraform](https://www.terraform.io/downloads.html) >= 1.0 for data sources
 * [Terraform](https://www.terraform.io/downloads.html) >= 1.8 for provider-defined functions
-* [Go](https://golang.org/doc/install) >= 1.26
+* [Go](https://golang.org/doc/install) >= 1.27.5
 
 ## Building the Provider
 
