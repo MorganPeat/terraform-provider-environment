@@ -7,7 +7,7 @@ Each lookup uses the exact environment variable name you pass, including any lea
 ## Documentation
 
 The documentation for this provider is available on the [Terraform Registry](https://registry.terraform.io/providers/morganpeat/environment/latest/docs).
-
+ 
 ## Example
 
 ```hcl
@@ -48,7 +48,7 @@ The data sources work with Terraform `>= 1.0`. Provider-defined functions such a
 
 * [Terraform](https://www.terraform.io/downloads.html) >= 1.0 for data sources
 * [Terraform](https://www.terraform.io/downloads.html) >= 1.8 for provider-defined functions
-* [Go](https://golang.org/doc/install) >= 1.25
+* [Go](https://golang.org/doc/install) >= 1.27.5
 
 ## Building the Provider
 
